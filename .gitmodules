@@ -1,0 +1,6 @@
+[submodule "browser-use"]
+	path = browser-use
+	url = git@github.com:kibria-miran/browser-use.git
+[submodule "bu-mini-agent"]
+	path = bu-mini-agent
+	url = git@github.com:kibria-miran/bu-mini-agent.git
