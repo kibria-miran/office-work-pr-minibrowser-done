@@ -1,0 +1,5 @@
+bu-mini/
+.venv/
+__pycache__/
+*.pyc
+15=fix

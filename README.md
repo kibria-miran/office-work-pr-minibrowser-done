@@ -8,7 +8,7 @@ Working collection for the mini browser-agent experiments.
 | --- | --- |
 | `browser-use/` | Voice-agent browser project (`mini.py`, `src/`, `tests/`). Tracked as a git submodule → [kibria-miran/browser-use](https://github.com/kibria-miran/browser-use) |
 | `bu-mini-agent/` | Minimal browser agent (`mini.py`). Tracked as a git submodule → [kibria-miran/bu-mini-agent](https://github.com/kibria-miran/bu-mini-agent) |
-| `bu-mini/` | Python 3.14 virtualenv used by the agents, including the `browser-harness` entry points. Committed here as-is (venv `.gitignore` bypassed) |
+| `bu-mini/` | Local Python 3.14 virtualenv used by the agents (ignored by git; recreate locally). |
 | `repomix-output.xml` | Repomix dump of the codebase, useful for feeding the whole project to an LLM |
 
 ## Cloning
